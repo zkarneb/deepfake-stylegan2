@@ -1,0 +1,15 @@
+# Virtual environment & cache
+venv/
+__pycache__/
+*.pyc
+
+# Dataset & Media (Krusial: cegah video/gambar masuk ke GitHub)
+data/
+*.mp4
+*.jpg
+*.png
+
+# Model weights & Checkpoints
+checkpoints/
+*.pth
+*.pt
