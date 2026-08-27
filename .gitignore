@@ -1,15 +1,22 @@
-# Virtual environment & cache
+# Virtual Environment
 venv/
+.venv/
+env/
+
+# Python Cache
 __pycache__/
 *.pyc
 
-# Dataset & Media (Krusial: cegah video/gambar masuk ke GitHub)
-data/
-*.mp4
-*.jpg
-*.png
+# Dataset & Checkpoints
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/splits/*
+!data/splits/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
 
-# Model weights & Checkpoints
-checkpoints/
-*.pth
-*.pt
+# OS / Editor Files
+.DS_Store
+.vscode/
